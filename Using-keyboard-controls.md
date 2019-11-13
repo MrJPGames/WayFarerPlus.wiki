@@ -8,6 +8,8 @@ Space: Submit and continue to next after review is done
 
 Left/Right arrow: Navigate through star ratings
 
+Backspace: exit popup, return home (after review) and navigate to previous star rating
+
 0: Reject portal regardless of current selection
 
 
