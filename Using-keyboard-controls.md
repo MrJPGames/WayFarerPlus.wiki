@@ -10,6 +10,8 @@ Left/Right arrow: Navigate through star ratings
 
 Backspace: exit popup, return home (after review) and navigate to previous star rating
 
+D: Mark current nomination as duplicate (currently selected duplicate)
+
 0: Reject portal regardless of current selection
 
 
