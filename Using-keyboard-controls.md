@@ -12,6 +12,8 @@ Backspace: exit popup, return home (after review) and navigate to previous star 
 
 D: Mark current nomination as duplicate (currently selected duplicate)
 
+",", "." (Also known as <, >): Move through duplicates
+
 0: Reject portal regardless of current selection
 
 
