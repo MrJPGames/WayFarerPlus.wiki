@@ -1,1 +1,3 @@
-- Home
+- [Home](https://github.com/MrJPGames/WayFarerPlus/wiki)
+- [Using keyboard controls](https://github.com/MrJPGames/WayFarerPlus/wiki/Using-keyboard-controls)
+- [Using presets](https://github.com/MrJPGames/WayFarerPlus/wiki/Using-presets)
